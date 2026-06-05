@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/bootstrap-grid.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/animation.css">
+        <link rel="stylesheet" href="css/JS.style.css">
+        <title>Итоги практики</title>
+    </head>
+    <body>
+        <!--hat bar-->
+         <div id="hat-bar" class="container-fluid">
+            <div id="hat-bar-style" class="row d-flex align-items-center">
+                <div class="col d-flex justify-content-center align-items-center">
+                    <a href="index.html" class="hat-btn-left hat-btn-style fs-3 d-flex justify-content-center align-items-center">
+                        <span class="ms-3 me-3 btn-font-style">Главная</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!--first section-->
+        <section class="pt-3 d-flex flex-column align-items-center">
+            <div id="hero-font" class="col fs-1">
+                <div class="mb-3">
+                    <h1>JavaScript</h1>
+                </div>
+            </div>
+             <div class="row d-flex justify-content-center">
+                <div class="information-block-style show-object short-delay adaptation-block-size col-12 mx-3 mb-3 d-flex flex-column align-items-center">                        
+                    <p class="fs-3 information-font-style">
+                        <b>JavaScript</b> – язык программирования, который делает страницы интерактивными. В отличие от HTML и CSS, он не просто описывает структуру или внешний вид, а выполняет действия в ответ на поведение пользователя.
+                        <br>
+                        <br>
+                        Я освоил основы работы с DOM – объектной моделью документа. Это позволяет управлять страницей через код.
+                        <br>
+                        <br>
+                        <b>Конкретные инструменты</b>
+                    </p>
+                    <ol class="fs-4 information-font-style">
+                        <li><span class="function-accent">getElementById()</span> – поиск элемента по идентификатору;</li>
+                        <li><span class="function-accent">querySelector()</span> – гибкий поиск по любому CSS-селектору;</li>
+                        <li><span class="function-accent">addEventListener()</span> –  обработка действий пользователя.</li>
+                    </ol>
+                    <br>
+                    <p class="fs-3 information-font-style">
+                        <b>Демонстрация</b>
+                        <br>
+                        Данная кнопка меняет цветовую тему страницы. Она работает через <span class="function-accent">querySelector</span> и <span class="function-accent">addEventListener</span>. Ниже представлен полный код.
+                    </p>
+                    <button id="change-theme">Change</button>
+                    <img class="my-3" src="picture/example-JS-btn.png" width="60%">
+                </div>
+        </section>
+        <script src="javascript/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/bootstrap-grid.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/animation.css">
+        <title>Итоги практики</title>
+    </head>
+    <body>
+        <!--hat bar-->
+         <div id="hat-bar" class="container-fluid">
+            <div id="hat-bar-style" class="row d-flex align-items-center">
+                <div class="col d-flex justify-content-center align-items-center">
+                    <a href="index.html" class="hat-btn-left hat-btn-style fs-3 d-flex justify-content-center align-items-center">
+                        <span class="ms-3 me-3 btn-font-style">Главная</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!--fist section-->
+        <section class="pt-3 d-flex flex-column align-items-center">
+            <div id="hero-font" class="col fs-1">
+                <div class="mb-3">
+                    <h1>CSS</h1>
+                </div>
+            </div>
+            <div class="row d-flex justify-content-center">
+                <div class="information-block-style show-object short-delay adaptation-block-size col-12 mx-3 mb-3">                        
+                    <p class="fs-3 information-font-style">
+                        <b>CSS</b> – язык оформления внешнего вида веб-страниц. В паре с HTML они образуют неразрывную связку: HTML задаёт, что где находится, а CSS как это выглядит.
+                        <br>
+                        Без CSS даже идеально структурированная страница остаётся просто набором текста и картинок, нагромождённых друг на друга. С CSS я могу управлять визуальным порядком, делать сайт удобным и эстетичным.
+                        <br>
+                        <br>
+                        <em>Важно: если раздел об HTML остался непрочитанным, лучше начать с него. CSS опирается на HTML-структуру, и без базы будет сложнее оценить мои решения.</em>
+                    </p>
+                </div>
+            </div>
+            <div class="row d-flex justify-content-center">
+                <div class="information-block-style show-object short-delay-1 adaptation-block-size col-12 mx-3 mb-3 d-flex flex-column">
+                    <p class="fs-3 information-font-style">
+                        CSS, как уже было сказанно выше, отвечает за внешний вид. Но вместо того чтобы показывать весь код, я выделю то, что использую чаще всего и что.
+                        <br>
+                        <br>
+                        <b>Мои основные инструменты в CSS</b>
+                    </p>
+                    <ol class="fs-4 information-font-style">
+                        <li><b>Анимации</b> (<span class="function-accent">@keyframes</span>, <span class="function-accent">animation</span>, <span class="function-accent">transition</span>). Я создаю плавные появления элементов, движение строк, вращение. Например, в моём проекте есть анимация загрузки с полосой, которая раскрывается, и квадратами по краям, которые поворачиваются.</li>
+                        <li><b>Медиа-запросы</b> (<span class="function-accent">@media</span>). Я адаптирую сайт под разные экраны: на мобильных устройствах элемент становится меньше, на настольных больше.</li>
+                        <li><b>Псевдоэлементы</b> (<span class="function-accent">::before</span>, <span class="function-accent">::after</span>) и псевдоклассы (<span class="function-accent">:hover</span>). Первые помогают создавать дополнительные визуальные элементы без лишней разметки в HTML, вторые делать интерфейс интерактивным.</li>
+                        <li><b>Кастомные шрифты</b> (<span class="function-accent">@font-face</span>). Я подключал шрифт Inter через файлы <span class="function-accent">.woff2</span> для более быстрой загрузки.</li>
+                    </ol>
+                    <p class="fs-3 information-font-style">
+                        <br>
+                        <b>Как это организовано в коде:</b>
+                        <br>
+                        Основные стили лежат в файле <span class="function-accent">style.css</span>, а повторяющиеся анимации для появления блоков я вынес в отдельный файл <span class="function-accent">animation.css</span>.
+                        <br>
+                        <br>
+                        На скриншотах ниже фрагмент моего <span class="function-accent">style.css</span> с анимацией загрузки и несколько примеров медиа-запросов и псевдоэлементов.
+                    </p>                   
+                </div>
+            </div>
+            <div class="row d-flex justify-content-center">
+                <div class="information-block-style show-object short-delay-2 adaptation-block-size col-12 mx-3 mb-3 d-flex flex-column align-items-center">
+                    <img src="picture/example-css-intro-code.png" width="70%">
+                    <em class="fs-5 information-font-style">(Часть кода с анимацией на главной странице)</em>
+                    <br>
+                    <br>
+                    <img class="my-3" src="picture/example-css-1.png" width="45%">
+                    <img src="picture/example-css-2.png" width="45%">
+                    <em class="fs-5 information-font-style">(Наиболее часто используемые стили на сайте)</em>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>
