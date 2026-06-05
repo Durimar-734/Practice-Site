@@ -1,0 +1,61 @@
+body {
+    transition: background-color 0.4s ease;
+}
+
+#change-theme {
+    all: unset;
+    cursor: pointer;
+
+    width: 200px;
+    height: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid;
+    border-color: #0B3D91;
+    border-radius: 12px;
+
+    background: none;
+    color: #0B3D91;
+    transition: border-color 0.8s ease, color 0.8s ease;
+
+    font-size: 24px;
+}
+
+#change-theme:hover {
+    border-color: #00A6A6;
+    color: #00A6A6;
+}
+
+body.dark-theme {
+    background-color: #0F172A;
+}
+
+body.dark-theme #hat-bar {
+    background-color: #0B1220;
+}
+
+body.dark-theme #hero-font {
+    color: #E2E8F0;
+}
+
+body.dark-theme .information-block-style {
+    background-color: #1E293B;
+    border: 1px solid #334155;
+}
+
+body.dark-theme .information-font-style {
+    color: #E2E8F0;
+}
+
+body.dark-theme .function-accent {
+    color: #00A6A6;
+}
+
+body.dark-theme #change-theme {
+    background-color: #2D9CDB;
+    color: white;
+    border: none;
+}

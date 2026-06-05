@@ -1,0 +1,44 @@
+.show-object {
+    opacity: 0;
+    animation: slideObject 0.7s ease 3.5s 1 forwards;
+}
+
+@keyframes slideObject {
+    from {transform: translateX(-10%); opacity: 0;}
+    to   {transform: translateX(auto); opacity: 1;}
+}
+
+.show-object-up {
+    opacity: 0;
+    animation: slideObjectUp 0.7s ease 3.5s 1 forwards;
+}
+
+
+@keyframes slideObjectUp {
+    from {transform: translateY(-10%); opacity: 0;}
+    to   {transform: translateY(auto); opacity: 1;}
+}
+
+.delay-1 {
+    animation-delay: 3.7s;
+}
+
+.delay-2 {
+    animation-delay: 3.9s;
+}
+
+.delay-3 {
+    animation-delay: 4.1s;
+}
+
+.short-delay {
+    animation-delay: 0.3s;
+}
+
+.short-delay-1 {
+    animation-delay: 0.5s;
+}
+
+.short-delay-2 {
+    animation-delay: 0.7s;
+}
